@@ -1,9 +1,20 @@
-Ah.. Taskflow is a website or you can say a webapp where we can manage our projects that we wanted to do. To be honest I had made this website to make my portfolio look nice and test my full-stack developer skill.
-It had teached me a lot that I may do some project like this... I am glad that I had made this project.
+TaskFlow
 
-I had used html,css,js, and json in this project.
+TaskFlow is a webapp where you can manage your projects and the tasks you want to complete.
 
- Main features is that we can add task, manage the task, delete it like that..
+To be honest I had made this website to make my portfolio look nice and test my full-stack developer skill.
 
- AI used: To be honest I had used less that 10% in this app cause I want to test myself. I would not say that I hadn;t used AI. I had use Ai but not as a copy paste tool as a teacher who had solved my doubts and teaches me what function does what.
- 
+ Features
+
+ We can Create new projects. We can Edit and delete projects.Add tasks to projects.If the task is completed we can mark it. Check project progress. Search for projects. Sort projects wherther it is in high, medium or low priority. View project deadlines in a calendar. Manage data from the settings page.
+
+ Technologies Used
+
+I used HTML, CSS and JavaScript for the frontend. Node.js and Express.js handle the backend, while SQLite is used to store the project data. I also used JSON to send data between the frontend and backend so that they can communicate and run.
+
+
+I also faced some problems while making the project, especially when connecting everything together. Sometimes a feature would work on one side but not the other, so I had to spend time finding and fixing the problem.
+
+## AI Used
+
+To be honest I had used less that 10% in this app cause I want to test myself. I would not say that I hadn;t used AI. I had use Ai but not as a copy paste tool as a teacher who had solved my doubts and teaches me what function does what.
