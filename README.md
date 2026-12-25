@@ -1,34 +1,21 @@
-# TaskFlow
 
-TaskFlow is a project management website that I made to manage projects and tasks in one place.
+TaskFlow is a website I made to manage projects and their tasks.
 
-This is one of the biggest projects I have made so far. I wanted to try something new and learn how frontend and backend work together.
+I made this project to try full-stack development and learn how to work with a backend and database.
 
-## Features
+Built With
 
-- Create, edit and delete projects.
-- Add and manage tasks.
-- Check project progress.
-- Search, filter and sort projects.
-- View deadlines in the calendar.
-- Manage data from settings.
-
-## Technologies Used
-
-- HTML
-- CSS
-- JavaScript
-- Node.js
-- Express.js
+- HTML, CSS and JavaScript
+- Node.js and Express.js
 - SQLite
 
-## What I Learned
+ About the Project
 
-I learned more about JavaScript, Node.js, Express.js, APIs and SQLite. I also learned how to connect the frontend with the backend and save data in a database.
+The frontend is made with HTML, CSS and JavaScript. I used Node.js and Express.js for the backend and SQLite to save the data.
 
-It was challenging at some points, but I learned a lot while making this project.
+The backend part was new for me. I faced some problems while connecting everything and getting the data to save properly. I also had to test the features multiple times to find and fix mistakes.
 
-## AI Declaration
+ AI Declaration
 
-I used AI to help me understand some things, write code and fix errors. I also made changes and tested the features while working on the project.
+I used AI for help with some code, understanding concepts and fixing errors during development. I also changed and tested the code while building the project.
 
