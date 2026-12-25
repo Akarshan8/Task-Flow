@@ -1,0 +1,595 @@
+
+/* TaskFlow Styles */
+
+/* Basic Reset */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #F5F5F2;
+    color: #222;
+    display: flex;
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 230px;
+    height: 100vh;
+    background: #1F2937;
+    color: white;
+    padding: 30px 20px;
+    position: fixed;
+    display: flex;
+    flex-direction: column;
+}
+
+.sidebar h2 {
+    font-size: 25px;
+    margin-bottom: 45px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sidebar nav a {
+    display: block;
+    color: #D1D5DB;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 6px;
+    transition: background-color 0.2s;
+}
+
+.sidebar nav a:hover {
+    background: #374151;
+    color: white;
+}
+
+.sidebar nav a.active {
+    background: #B58A45;
+    color: white;
+}
+
+.sidebar-footer {
+    margin-top: auto;
+    line-height: 1.6;
+}
+
+.sidebar-footer small {
+    color: #9CA3AF;
+}
+
+/* Main Content */
+
+.main-content {
+    margin-left: 230px;
+    width: calc(100% - 230px);
+    padding: 40px;
+}
+
+/* Header */
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 35px;
+}
+
+.topbar h1 {
+    font-size: 30px;
+    margin-bottom: 8px;
+}
+
+.topbar p,
+.section-heading p {
+    color: #777;
+}
+
+/* Buttons */
+
+button {
+    background: #B58A45;
+    color: white;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #967039;
+}
+
+/* Overview Cards */
+
+.overview {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    margin-bottom: 40px;
+}
+
+.overview-card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #E5E5E5;
+}
+
+.overview-card p {
+    color: #777;
+    margin-bottom: 15px;
+}
+
+.overview-card h2 {
+    font-size: 30px;
+}
+
+/* Projects Section */
+
+.projects-section {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #E5E5E5;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    margin-bottom: 8px;
+}
+
+/* Empty Message */
+
+.empty-message {
+    text-align: center;
+    padding: 55px 15px;
+    background-color: #FAFAF8;
+    border-radius: 8px;
+}
+
+.empty-message p {
+    color: #777;
+    margin-top: 10px;
+}
+
+/* Project Cards */
+
+.project-card {
+    background-color: #FAFAF8;
+    padding: 20px;
+    border: 1px solid #E5E7EB;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+
+.project-card h3 {
+    margin-bottom: 10px;
+    color: #1F2937;
+}
+
+.project-card p {
+    margin-bottom: 10px;
+    color: #6B7280;
+}
+
+/* Project Card Buttons */
+
+.project-card button {
+    background-color: #B58A45;
+    color: white;
+    padding: 8px 14px;
+    border-radius: 5px;
+    margin-top: 10px;
+    margin-right: 8px;
+}
+
+.project-card button:hover {
+    background-color: #967039;
+}
+
+/* Task Container */
+
+.task-container {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.task-container input[type="text"] {
+    padding: 10px;
+    border: 1px solid #D1D5DB;
+    border-radius: 5px;
+    flex: 1;
+    min-width: 150px;
+}
+
+.task-container input[type="checkbox"] {
+    cursor: pointer;
+}
+
+.task-container span {
+    margin-right: 10px;
+}
+
+/* Project Form */
+
+.project-form-container {
+    display: none;
+    background: white;
+    padding: 25px;
+    border: 1px solid #E5E5E5;
+    border-radius: 10px;
+    margin-bottom: 30px;
+}
+
+.project-form-container h2 {
+    margin-bottom: 20px;
+}
+
+#project-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+#project-form input,
+#project-form textarea,
+#project-form select {
+    padding: 12px;
+    border: 1px solid #D1D5DB;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+}
+
+#project-form textarea {
+    min-height: 90px;
+    resize: vertical;
+}
+
+#cancel-project-btn {
+    background: #6B7280;
+}
+
+#cancel-project-btn:hover {
+    background: #4B5563;
+}
+
+/* Project Search */
+
+.search-container {
+    margin-bottom: 20px;
+}
+
+.search-container input,
+.search-container select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: 1px solid #D1D5DB;
+    border-radius: 6px;
+    font-family: Arial, sans-serif;
+    background-color: white;
+}
+
+/* Deadline Status Labels */
+
+.deadline-status {
+    display: inline-block;
+    padding: 6px 10px;
+    border-radius: 5px;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.upcoming {
+    background-color: #DCFCE7;
+    color: #166534;
+}
+
+.due-today {
+    background-color: #FEF3C7;
+    color: #92400E;
+}
+
+.overdue {
+    background-color: #FEE2E2;
+    color: #991B1B;
+}
+
+.no-deadline {
+    background-color: #E5E7EB;
+    color: #374151;
+}
+
+/* Task Progress Bar */
+
+.progress-bar {
+    width: 100%;
+    height: 10px;
+    background-color: #E5E7EB;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: #B58A45;
+    border-radius: 10px;
+}
+
+/* Calendar Page */
+
+#calendar-container {
+    margin-top: 20px;
+}
+
+#calendar-container .project-card {
+    margin-bottom: 15px;
+}
+
+#calendar-container .deadline-status {
+    margin-top: 5px;
+}
+
+/* Settings Page */
+
+.settings-card {
+    background-color: #FAFAF8;
+    padding: 20px;
+    border: 1px solid #E5E7EB;
+    border-radius: 10px;
+    margin-top: 20px;
+}
+
+.settings-card h3 {
+    margin-bottom: 15px;
+    color: #1F2937;
+}
+
+.settings-card p {
+    margin-bottom: 10px;
+    color: #6B7280;
+}
+
+#clear-data-btn {
+    background-color: #B91C1C;
+    color: white;
+    padding: 10px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+#clear-data-btn:hover {
+    background-color: #991B1B;
+}
+
+/* Tablet Screens */
+
+@media screen and (max-width: 900px) {
+
+    .sidebar {
+        width: 180px;
+    }
+
+    .main-content {
+        margin-left: 180px;
+        width: calc(100% - 180px);
+        padding: 20px;
+    }
+
+    .overview {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+/* Mobile Screens */
+
+@media screen and (max-width: 700px) {
+
+    body {
+        display: block;
+    }
+
+    .sidebar {
+        position: relative;
+        width: 100%;
+        height: auto;
+        padding: 15px;
+    }
+
+    .sidebar h2 {
+        margin-bottom: 15px;
+    }
+
+    .sidebar nav {
+        display: flex;
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 5px;
+    }
+
+    .sidebar nav a {
+        padding: 10px;
+    }
+
+    .main-content {
+        margin-left: 0;
+        width: 100%;
+        padding: 15px;
+    }
+
+    .topbar {
+        flex-wrap: wrap;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .overview {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+    }
+
+    .overview-card {
+        padding: 15px;
+    }
+
+    .project-card {
+        padding: 15px;
+    }
+
+}
+
+/* Very Small Screens */
+
+@media screen and (max-width: 400px) {
+
+    .overview {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar nav a {
+        font-size: 13px;
+    }
+
+}
+
+/* Delete Confirmation Model */
+
+.delete-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(31, 41, 55, 0.65);
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+    padding: 20px;
+}
+
+/* SHow Modal */
+
+.delete-modal.show {
+    display: flex;
+}
+
+/* Modal Content Box */
+
+.delete-modal-content {
+    background: #FFFFFF;
+    width: 100%;
+    max-width: 420px;
+    padding: 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Warning Icon */
+
+.delete-modal-icon {
+    width: 50px;
+    height: 50px;
+    background : #FEF3C7;
+    color: #92400E;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-weight: bold;
+    margin: 0 auto 20px;
+}
+
+/* Modal Heading */
+
+.delete-modal-content h2 {
+    color: #1F2937;
+    margin-bottom: 12px;
+}
+
+/* Modal Message */
+.delete-modal-content p {
+    color: #6B7280;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+/* Modal Buttons */
+
+.delete-modal-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+}
+
+/* Modal Animation */
+
+.delete-modal-content {
+    animation: modalAppear 0.2s ease-out;
+}
+
+@keyframes modalAppear {
+
+    from {
+        opacity: 0;
+        transform: translateY(10px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+/* Cancel Button */
+
+#cancel-delete-btn {
+    background: #e5e7eb;
+    color: #1F2937;
+}
+
+#cancel-delete-btn:hover {
+    background: #D1D5DB;
+}
+
+/* Confirm Delete button */
+
+#confirm-delete-btn {
+    background: #B91C1C;
+    color: white;
+}
+
+#confirm-delete-btn:hover {
+    background: #991B1B;
+}
+
+/* Project delete button */
+
+.project-card .delete-project-btn {
+    background: #B91C1C;
+}
+
+.project-card .delete-project-btn:hover {
+    background: #991B1B;
+}

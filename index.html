@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>TaskFlow - Project Management</title>
+
+    <link rel="stylesheet" href="style.css" />
+  </head>
+
+  <body>
+    <!-- Main Sidebar -->
+
+    <aside class="sidebar">
+      <h2>TaskFlow</h2>
+
+      <nav>
+        <a href="index.html" class="active">Dashboard</a>
+        <a href="index.html#projects-section">My Projects</a>
+        <a href="calendar.html">Calendar</a>
+        <a href="settings.html">Settings</a>
+      </nav>
+
+      <div class="sidebar-footer">
+        <p>TaskFlow</p>
+        <small>Organize your work</small>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+
+    <main class="main-content">
+      <!-- Dashboard Header -->
+
+      <header class="topbar">
+        <div>
+          <h1>Dashboard</h1>
+          <p>Welcome back! Here's your overview.</p>
+        </div>
+
+        <button id="new-project-btn">+ New Project</button>
+      </header>
+
+      <!-- Overview Cards -->
+
+      <section class="overview">
+        <div class="overview-card">
+          <p>Total Projects</p>
+          <h2 id="total-projects">0</h2>
+        </div>
+
+        <div class="overview-card">
+          <p>Completed Tasks</p>
+          <h2 id="completed-tasks">0</h2>
+        </div>
+
+        <div class="overview-card">
+          <p>Pending Tasks</p>
+          <h2 id="pending-tasks">0</h2>
+        </div>
+
+        <div class="overview-card">
+          <p>Overall Progress</p>
+          <h2 id="overall-progress">0%</h2>
+        </div>
+      </section>
+
+      <!-- New Project Form -->
+
+      <div class="project-form-container" id="project-form-container">
+        <h2>Create New Project</h2>
+
+        <form id="project-form">
+          <label for="project-name">Project Name</label>
+
+          <input
+            type="text"
+            id="project-name"
+            placeholder="Enter your project name"
+            required
+          />
+
+          <label for="project-description">Description</label>
+
+          <textarea
+            id="project-description"
+            placeholder="Enter your project description"
+          ></textarea>
+
+          <label for="project-priority">Priority</label>
+
+          <select id="project-priority">
+            <option value="Low">Low</option>
+            <option value="Medium" selected>Medium</option>
+            <option value="High">High</option>
+          </select>
+
+          <!-- Project Deadline -->
+
+          <label for="project-deadline">Deadline</label>
+
+          <input type="date" id="project-deadline" />
+
+          <button type="submit" id="save-project-btn">Create Project</button>
+
+          <button type="button" id="cancel-project-btn">Cancel</button>
+        </form>
+      </div>
+
+      <!-- Project Section -->
+
+      <section class="projects-section" id="projects-section">
+        <div class="section-heading">
+          <h2>My Projects</h2>
+          <p>Your recent projects</p>
+        </div>
+
+        <!-- Project Search and Filters -->
+
+        <div class="search-container">
+          <input
+            type="text"
+            id="search-project"
+            placeholder="Search your projects..."
+          />
+
+          <!-- Priority Filter -->
+
+          <select id="priority-filter">
+            <option value="All">All Priorities</option>
+            <option value="Low">Low Priority</option>
+            <option value="Medium">Medium Priority</option>
+            <option value="High">High Priority</option>
+          </select>
+
+          <!-- Deadline Filter -->
+
+          <select id="deadline-filter">
+            <option value="All">All Deadlines</option>
+            <option value="Upcoming">Upcoming</option>
+            <option value="Due Today">Due Today</option>
+            <option value="Overdue">Overdue</option>
+            <option value="No Deadline">No Deadline</option>
+          </select>
+
+          <!-- Project Sorting -->
+
+          <select id="sort-projects">
+            <option value="newest">Newest First</option>
+            <option value="oldest">Oldest First</option>
+            <option value="high">Highest Priority</option>
+            <option value="low">Lowest Priority</option>
+          </select>
+        </div>
+
+        <!-- Projects Container -->
+
+        <div id="projects-container">
+          <div class="empty-message">
+            <h3>No projects yet</h3>
+            <p>Create your first project to get started.</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Delete Confiramtion Modal -->
+
+    <div class="delete-modal" id="delete-modal" aria-hidden="true">
+      <div
+        class="delete-modal-content"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="delete-modal-title"
+      >
+        <div class="delete-modal-icon">!</div>
+
+        <h2 id="delete-modal-title">Delete Project?</h2>
+
+        <p id="delete-modal-message">
+          Are you sure you want to delete this project? This action cannot be
+          undone.
+        </p>
+
+        <div class="delete-modal-buttons">
+          <button type="button" id="cancel-delete-btn">Cancel</button>
+
+          <button type="button" id="confirm-delete-btn">Delete Project</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+  </body>
+</html>
