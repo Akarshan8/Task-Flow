@@ -1,114 +1,68 @@
-# Task-Flow
 # TaskFlow
 
-TaskFlow is a project management website that I made to help manage projects and their tasks in one place.
+TaskFlow is a project management website that I made to manage projects and their tasks in one place.
 
-This is one of the biggest projects I have worked on so far. I started it to learn more about web development and to try building something that uses both frontend and backend technologies.
+This is probably one of the biggest projects I have made so far. I wanted to try something different and make a website that has both frontend and backend instead of just making a normal website.
 
-## What can you do with TaskFlow?
+## What does it have?
 
 - Create new projects.
-- Edit project details.
-- Delete projects.
-- Add tasks inside projects.
+- Edit and delete projects.
+- Add tasks to projects.
 - Mark tasks as completed.
-- See project progress.
+- Check project progress.
 - Search for projects.
 - Filter projects by priority and deadline.
 - Sort projects.
-- View project deadlines in the calendar.
-- Manage application data from settings.
+- Check project deadlines in the calendar.
+- Manage data from the settings page.
 
-## Technologies I Used
+## What I Used
 
-**Frontend:**
 - HTML
 - CSS
 - JavaScript
-
-**Backend:**
 - Node.js
 - Express.js
-
-**Database:**
 - SQLite
 
-## How to Run the Project
+HTML, CSS and JavaScript are used for the frontend, Node.js and Express.js for the backend, and SQLite for storing the data.
 
-You need Node.js and Visual Studio Code installed.
+## How It Works
 
-**Step 1: Open the project folder**
+The frontend is where we use the website and all its features. JavaScript handles the buttons and other things and sends the data to the backend.
 
-Open the Task Flow folder in VS Code.
+The backend receives the requests and works with the SQLite database. The database stores the projects and their information, so they don't disappear when the page is refreshed.
 
-**Step 2: Open the backend terminal**
+It took me some time to understand how all these things work together.
 
-```bash
-cd Backend
-```
+## Problems I Faced
 
-**Step 3: Install packages**
+This project took me a lot of time to make. It was not as easy as I first thought.
 
-```bash
-npm install
-```
+I already knew HTML and CSS, but I had to learn more JavaScript and also work with Node.js, Express.js and SQLite. Most of these things were quite new for me.
 
-**Step 4: Start the backend**
+The hardest part was connecting the frontend, backend and database. Sometimes I thought everything was working, but then something else stopped working. I had to check my code again and again to find what was wrong.
 
-```bash
-npm run dev
-```
+I also spent a lot of time testing the features, fixing small mistakes and making sure that the data was actually getting saved.
 
-The backend will run on `http://localhost:3000`.
-
-**Step 5: Open the frontend**
-
-Go to the Frontend folder, right-click `index.html`, and select Open with Live Server.
-
-Now you can use TaskFlow in your browser.
-
-Remember to keep the backend running while using the website.
-
-## How the Project Works
-
-The frontend is where users interact with the website. JavaScript handles the different features and sends requests to the backend.
-
-The backend is made with Node.js and Express.js. It receives requests from the frontend and performs operations on the database.
-
-SQLite is used to store project information. This means the data does not disappear just because the browser is refreshed.
-
-## Some Difficulties I Faced
-
-This project took me quite a lot of time to complete.
-
-At first, I was more familiar with HTML and CSS, but this project required me to work with JavaScript, Node.js, Express.js, APIs, and SQLite too.
-
-Some things were difficult for me, especially connecting the frontend with the backend and making sure the database saved and returned the correct information.
-
-I also faced different problems while making features work together. Sometimes a feature worked on its own but caused problems after connecting it with other parts of the project.
-
-I had to spend a lot of time checking my code, finding mistakes, testing things again, and fixing problems.
-
-The backend and database were especially new learning experiences for me. I did not want to leave the project with buttons that only looked functional, so I tried to make the actual features work too.
+There were times when I got stuck on problems for quite a while, but I kept working on them until I got things working.
 
 ## What I Learned
 
-While making TaskFlow, I learned:
+I learned many new things while making TaskFlow:
 
-- More about JavaScript.
-- How Node.js works.
-- How to use Express.js.
-- How frontend and backend communicate.
-- How to create and use an SQLite database.
-- How to send API requests.
-- How to save, update, and delete data.
+- More JavaScript.
+- Basics of Node.js and Express.js.
+- How frontend and backend work together.
+- How APIs work.
+- How to use SQLite.
+- How to save, edit and delete data using a database.
 - How to find and fix errors.
 
-I still have a lot to learn, but this project helped me understand full-stack development much better.
+I still have a lot to learn, but I think I understand full-stack development much better now.
 
-## Future Plans
+AI Declaration
+I used AI tools during the development of TaskFlow to help me understand some concepts, find mistakes, and solve coding problems. I also used AI when I got stuck on certain parts of the project.
 
-There are still things I would like to add in the future, such as user login, multiple accounts, and online database support.
-
-For now, I am happy with what I have built and learned from this project.
-
+However, I worked on the project myself, tested the features, made changes, and learned how the different parts work together. AI was used as a learning and development assistant, not as a replacement for my own work.
